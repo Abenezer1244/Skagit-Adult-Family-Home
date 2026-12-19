@@ -85,7 +85,7 @@ export function Footer() {
             </nav>
             <p className="text-sand/50 text-xs">
               &copy; {new Date().getFullYear()} {SITE.legalName}. All rights
-              reserved.
+              reserved.{" · "}<a href="https://aielevatedigitals.com" rel="noopener" style={{ color: "inherit" }}>Website by Elevate Digitals</a>
             </p>
           </div>
         </div>
