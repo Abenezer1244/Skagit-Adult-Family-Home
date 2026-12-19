@@ -9,6 +9,7 @@ export const metadata: Metadata = {
   title: "Terms of Service",
   description:
     "Terms of Service for using the Skagit River Adult Family Home website.",
+  alternates: { canonical: "/terms" },
 };
 
 export default function TermsPage() {

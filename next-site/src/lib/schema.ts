@@ -2,7 +2,7 @@ import { SITE } from "./constants";
 
 export const localBusinessSchema = {
   "@context": "https://schema.org",
-  "@type": ["NursingHome", "LocalBusiness"],
+  "@type": "LocalBusiness",
   "@id": `${SITE.url}/#business`,
   name: SITE.legalName,
   alternateName: "Skagit River AFH",
@@ -39,21 +39,6 @@ export const localBusinessSchema = {
       description: "Office hours",
     },
   ],
-  specialOpeningHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday",
-    ],
-    opens: "00:00",
-    closes: "23:59",
-    description: "24/7 awake care staff on site",
-  },
   areaServed: {
     "@type": "City",
     name: "Mount Vernon",
